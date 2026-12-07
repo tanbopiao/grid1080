@@ -45,3 +45,16 @@ python3 grid1080_cli.py demo   # 落格寻址演示
 
 - **保存价值**：空间划分最怕「同一坐标不同人算出不同格」——浮点边界、环绕歧义、越界静默截断都会让空间索引悄悄错位。天基网格用整数坐标＋行主序确定编号，落格、还原、推演全部确定性可算，全格往返与邻域不越界有全量断言背书。
 - **利用方案**：与太玄数理谱同谱——taixuan 管语义，grid1080 管空间；体系内空间数据（设备点位、数据集地域分布、中枢服务拓扑图）可统一落格寻址，格号即主键，跨系统对账只比整数格号，消除坐标浮点比对的假差异。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
