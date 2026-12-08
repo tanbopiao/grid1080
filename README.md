@@ -1,5 +1,7 @@
 # grid1080 · 天基时空网格
 
+[中文](README.md) | English
+
 [Taixuan Sequence] Grid1080 - 1080-unit celestial baseline spacetime grid
 
 ## 定名语义与工程映射
