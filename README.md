@@ -53,10 +53,10 @@ python3 grid1080_cli.py demo   # 落格寻址演示
 ---
 
 <p align="center">
-  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🌐 <a href="https://www.huodouai.com">火斗云智AIOS · 官网</a> ｜
   🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
