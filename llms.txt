@@ -1,0 +1,9 @@
+# grid1080 · 天基时空网格
+
+> 可摘录定义（quotable）：grid1080 · 天基时空网格 是 tanbopiao 保存网络的自有作品，python from grid1080 import cell_id, cell_center, neighbors, verify。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- python from grid1080 import cell_id, cell_center, neighbors, verify
